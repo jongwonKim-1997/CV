@@ -167,21 +167,18 @@ content:
           <div style="margin-left:174px;margin-bottom:.9em;font-size:1.5rem;color:#555;line-height:1.5">Yoon, S., <b>Kim, J.</b>, Ha, J. and Ko, Y. M.*</div>
       - layout: right
         border: weak
-        title: IEEE TSM
-        sub_title: IEEE Transactions on Semiconductor Manufacturing
+        title: IEEE Transactions on Semiconductor Manufacturing
         description: |
           <div style="display:flex;align-items:baseline;gap:14px;margin-bottom:.4em;font-size:1.6rem;line-height:1.5"><span style="flex:0 0 160px;color:#777;font-size:1.5rem;font-variant-numeric:tabular-nums;white-space:nowrap"><span class='label label-success' style='display:inline-block;padding:.35em .7em;font-size:1.3rem;font-weight:500;letter-spacing:.02em'>2026</span></span><b>Online Surface Temperature Monitoring System for Semiconductor Automated Test Equipment Using Local Gaussian Process</b></div>
           <div style="margin-left:174px;margin-bottom:.9em;font-size:1.5rem;color:#555;line-height:1.5"><b>Kim, J.</b>, Baik, S. M., Yu, D., Kim, J. and Ko, Y. M.*</div>
       - layout: right
         border: weak
-        title: KBS
-        sub_title: Knowledge-Based Systems
+        title: Knowledge-Based Systems
         description: |
           <div style="display:flex;align-items:baseline;gap:14px;margin-bottom:.4em;font-size:1.6rem;line-height:1.5"><span style="flex:0 0 160px;color:#777;font-size:1.5rem;font-variant-numeric:tabular-nums;white-space:nowrap"><span class='label label-success' style='display:inline-block;padding:.35em .7em;font-size:1.3rem;font-weight:500;letter-spacing:.02em'>2025</span></span><b>Constrained Density-Based Spatial Clustering of Applications with Noise (DBSCAN) Using Hyperparameter Optimization</b></div>
           <div style="margin-left:174px;margin-bottom:.9em;font-size:1.5rem;color:#555;line-height:1.5"><b>Kim, J.</b>, Lee, H. Y. and Ko, Y. M.*</div>
       - layout: right
-        title: KSII TIIS
-        sub_title: KSII Transactions on Internet and Information Systems
+        title: KSII Transactions on Internet and Information Systems        
         description: |
           <div style="display:flex;align-items:baseline;gap:14px;margin-bottom:.4em;font-size:1.6rem;line-height:1.5"><span style="flex:0 0 160px;color:#777;font-size:1.5rem;font-variant-numeric:tabular-nums;white-space:nowrap"><span class='label label-success' style='display:inline-block;padding:.35em .7em;font-size:1.3rem;font-weight:500;letter-spacing:.02em'>2024</span></span><b>A Probabilistic Fish Growth Model for a Smart Aquaculture System</b></div>
           <div style="margin-left:174px;margin-bottom:.9em;font-size:1.5rem;color:#555;line-height:1.5"><b>Kim, J.</b>, Park, E., Cho, S., Kwon, K. and Ko, Y. M.*</div>
