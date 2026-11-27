@@ -187,12 +187,12 @@ content:
     content:
       - layout: right
         border: weak
-        title: "IISE Annual Conference & Expo"
+        title: "IISE Annual Conference & Expo 2026"
         description: |
           <div style="display:flex;align-items:baseline;gap:14px;margin-bottom:.4em;font-size:1.6rem;line-height:1.5"><span style="flex:0 0 160px;color:#777;font-size:1.5rem;font-variant-numeric:tabular-nums;white-space:nowrap"><span class='label label-default' style='display:inline-block;padding:.35em .7em;font-size:1.3rem;font-weight:500;letter-spacing:.02em'>2026</span></span><b>A Theoretically Guaranteed Anomaly Score for Time-Series Anomaly Detection with Foundation Models</b></div>
           <div style="margin-left:174px;margin-bottom:.9em;font-size:1.5rem;color:#555;line-height:1.5"><b>Kim, J.</b> and Ko, Y. M.*</div>
       - layout: right
-        title: "IISE Annual Conference & Expo"
+        title: "IISE Annual Conference & Expo 2025"
         description: |
           <div style="display:flex;align-items:baseline;gap:14px;margin-bottom:.4em;font-size:1.6rem;line-height:1.5"><span style="flex:0 0 160px;color:#777;font-size:1.5rem;font-variant-numeric:tabular-nums;white-space:nowrap"><span class='label label-default' style='display:inline-block;padding:.35em .7em;font-size:1.3rem;font-weight:500;letter-spacing:.02em'>2025</span></span><b>Timeseries Foundation Model for Anomaly Detection in Manufacturing Sensor Data</b></div>
           <div style="margin-left:174px;margin-bottom:.9em;font-size:1.5rem;color:#555;line-height:1.5"><b>Kim, J.</b> and Ko, Y. M.*</div>
