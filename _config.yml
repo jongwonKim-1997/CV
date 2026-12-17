@@ -22,7 +22,7 @@ github_username:  jongwonKim-1997
 # facebook_username: jekyll
 # flickr_username: jekyll
 # instagram_username: jekyll
-# linkedin_username: jekyll
+linkedin_username: jongwonkim1997
 # xing_username: jekyll
 # pinterest_username: jekyll
 # youtube_username: jekyll
@@ -147,6 +147,15 @@ content:
     content:
       - layout: right
         border: weak
+        title: ICLR (Accepted)
+        sub_title: International Conference on Learning Representations
+        link: https://openreview.net/forum?id=EpNV8cjGLt
+        link_text: OpenReview
+        description: |
+          <div style="display:flex;align-items:baseline;gap:14px;margin-bottom:.4em;font-size:1.6rem;line-height:1.5"><span style="flex:0 0 min(160px,22%);color:#777;font-size:1.5rem;font-variant-numeric:tabular-nums;white-space:nowrap"><span class='label label-primary' style='display:inline-block;padding:.35em .7em;font-size:1.3rem;font-weight:500;letter-spacing:.02em'>2027</span></span><b>DaTS-Mix: Selecting Pretraining Mixtures for Time-Series Foundation Models Using Domain and Temporal Statistics</b></div>
+          <div style="margin-left:calc(min(160px,22%) + 14px);margin-bottom:.9em;font-size:1.5rem;color:#555;line-height:1.5"><b>Kim, J.</b>, Park, J., Ha, J., Lee, J., Son, M., Song, B. and Ko, Y. M.*</div>
+      - layout: right
+        border: weak
         title: NeurIPS
         sub_title: Conference on Neural Information Processing Systems
         description: |
@@ -185,6 +194,17 @@ content:
         description: |
           <div style="display:flex;align-items:baseline;gap:14px;margin-bottom:.4em;font-size:1.6rem;line-height:1.5"><span style="flex:0 0 160px;color:#777;font-size:1.5rem;font-variant-numeric:tabular-nums;white-space:nowrap"><span class='label label-success' style='display:inline-block;padding:.35em .7em;font-size:1.3rem;font-weight:500;letter-spacing:.02em'>2024</span></span><b>A Probabilistic Fish Growth Model for a Smart Aquaculture System</b></div>
           <div style="margin-left:174px;margin-bottom:.9em;font-size:1.5rem;color:#555;line-height:1.5"><b>Kim, J.</b>, Park, E., Cho, S., Kwon, K. and Ko, Y. M.*</div>
+  - title: Preprints
+    layout: list
+    content:
+      - layout: right
+        title: arXiv
+        link: https://arxiv.org/abs/2612.21660
+        link_text: "2612.21660"
+        description: |
+          <div style="display:flex;align-items:baseline;gap:14px;margin-bottom:.4em;font-size:1.6rem;line-height:1.5"><span style="flex:0 0 min(160px,22%);color:#777;font-size:1.5rem;font-variant-numeric:tabular-nums;white-space:nowrap"><span class='label label-default' style='display:inline-block;padding:.35em .7em;font-size:1.3rem;font-weight:500;letter-spacing:.02em'>2026</span></span><b>MTSFM: A Manufacturing Time-Series Foundation Model from Heterogeneous Industrial Data</b></div>
+          <div style="margin-left:calc(min(160px,22%) + 14px);margin-bottom:.9em;font-size:1.5rem;color:#555;line-height:1.5"><b>Kim, J.</b><sup>†</sup>, Son, M.<sup>†</sup>, Lee, J.<sup>†</sup>, Ha, J., Park, J., Yoon, S., Song, B., Lim, C., Cho, H. and Ko, Y. M.*</div>
+          <div style="margin-left:calc(min(160px,22%) + 14px);font-size:1.3rem;color:#777">† Equal contribution</div>
   - title: Presentations
     layout: list
     content:
