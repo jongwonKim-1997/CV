@@ -125,7 +125,7 @@ content:
           <div style="display:flex;align-items:baseline;gap:14px;margin-bottom:.4em;font-size:1.6rem;line-height:1.5"><span style="flex:0 0 min(160px,22%);color:#777;font-size:1.5rem;font-variant-numeric:tabular-nums;white-space:nowrap"><span class='label label-default' style='display:inline-block;padding:.35em .7em;font-size:1.3rem;font-weight:500;letter-spacing:.02em'>2026</span></span><b><a href="https://arxiv.org/abs/2612.21660" target="_blank" rel="noopener noreferrer" style="color:inherit;text-underline-offset:.18em">MTSFM: A Manufacturing Time-Series Foundation Model from Heterogeneous Industrial Data</a></b></div>
           <div style="margin-left:calc(min(160px,22%) + 14px);margin-bottom:.9em;font-size:1.5rem;color:#555;line-height:1.5"><b>Kim, J.</b><sup>†</sup>, Son, M.<sup>†</sup>, Lee, J.<sup>†</sup>, Ha, J., Park, J., Yoon, S., Song, B., Lim, C., Cho, H. and Ko, Y. M.*</div>
           <div style="margin-left:calc(min(160px,22%) + 14px);font-size:1.3rem;color:#777">† Equal contribution</div>
-    - title: Education
+  - title: Education
     layout: list
     content:
       - layout: right
@@ -148,7 +148,7 @@ content:
         description: |
           <div style="display:flex;align-items:baseline;gap:14px;margin-bottom:.4em;font-size:1.6rem;line-height:1.5"><span style="flex:0 0 min(160px,32%);color:#777;font-size:1.5rem;font-variant-numeric:tabular-nums;white-space:normal">2015.03 – 2020.02</span><b>B.S. in Industrial and Management Engineering and Mathematics</b></div>
           <div style="margin-left:calc(min(160px,32%) + 14px);margin-bottom:.9em;font-size:1.5rem;color:#555;line-height:1.5">Double major</div>
-    - title: Projects
+  - title: Projects
     layout: list
     content:
       - layout: top
