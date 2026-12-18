@@ -8,7 +8,7 @@ version: 2
 # Personal info
 name: Jongwon Kim
 title: "Postdoctoral Researcher, POSTECH"
-email:  pioneer0517@postech.ac.kr, jongwon.kim@lstlab.org
+email:  jongwon.kim@lstlab.org, pioneer0517@postech.ac.kr
 # email_title: Email (Email title override)
 
 # Dark Mode (true/false/never)
@@ -48,11 +48,11 @@ additional_links:
 about_title: About Me
 about_profile_image: images/jongwonkim.jpg
 about_content: | # this will include new lines to allow paragraphs
-    Hi, I am a postdoctoral researcher at the Future IT Innovation Laboratory at POSTECH. I received my Ph.D. in Industrial and Management Engineering from POSTECH in August 2026. 
+    Hi, I am a postdoctoral researcher at the Future IT Innovation Laboratory at POSTECH. I received my Ph.D. in Industrial and Management Engineering from POSTECH in August 2026.. 
     
-    My research focuses on pretraining **time-series foundation models** ([DaTS-Mix](https://openreview.net/forum?id=EpNV8cjGLt), ICLR 2027) and **TSFM-based anomaly detection** ([GAPS](https://openreview.net/forum?id=ewNIO4p75i), NeurIPS 2026, and [Complexity and Statistics](https://proceedings.iclr.cc/paper_files/paper/2026/hash/d06768735ce7d11ade5baef7099b4e05-Abstract-Conference.html), ICLR 2026). I also develop **manufacturing-specific TSFMs** ([MTSFM](https://arxiv.org/abs/2612.21660), arXiv 2026). My applied research includes temperature monitoring for semiconductor test equipment ([IEEE Transactions on Semiconductor Manufacturing](https://doi.org/10.1109/TSM.2026.3665465), 2026). I have collaborated with Samsung Electronics, SK hynix, POSCO, and KETI.  
+    My research on **time-series foundation models (TSFMs)** focuses on pretraining ([DaTS-Mix](https://openreview.net/forum?id=EpNV8cjGLt), ICLR 2027) and TSFM-based anomaly detection ([GAPS](https://openreview.net/forum?id=ewNIO4p75i), NeurIPS 2026, and [Complexity and Statistics](https://proceedings.iclr.cc/paper_files/paper/2026/hash/d06768735ce7d11ade5baef7099b4e05-Abstract-Conference.html), ICLR 2026).  I also develop **manufacturing-specific TSFMs** ([MTSFM](https://arxiv.org/abs/2612.21660), arXiv 2026). My applied research includes semiconductor manufacturing applications ([IEEE Transactions on Semiconductor Manufacturing](https://doi.org/10.1109/TSM.2026.3665465), 2026). I have collaborated with Samsung Electronics, SK hynix, POSCO, and KETI.
 
-    I am on the job market for positions starting in September 2027. Please feel free to [contact me](mailto:pioneer0517@postech.ac.kr).
+    I am on the job market for positions starting in **September 2027**. Please feel free to [contact me](mailto:pioneer0517@postech.ac.kr).
 #  Write an awesome description about yourself here, this supports markdown, so you can add [links](http://foobar.com) and highlight things <mark>like this</mark>.
 
 #  You can even add paragraphs by using empty lines like this and add anything else [markdown](https://www.markdownguide.org/getting-started#what-is-markdown) supports such as
@@ -142,7 +142,7 @@ content:
         description: |
           <div style="display:flex;align-items:baseline;gap:14px;margin-bottom:.4em;font-size:1.6rem;line-height:1.5"><span style="flex:0 0 min(160px,32%);color:#777;font-size:1.5rem;font-variant-numeric:tabular-nums;white-space:normal">2015.03 – 2020.02</span><b>B.S. in Industrial and Management Engineering and Mathematics</b></div>
           <div style="margin-left:calc(min(160px,32%) + 14px);margin-bottom:.9em;font-size:1.5rem;color:#555;line-height:1.5">Double major</div>
-  - title: Conference Papers
+  - title: Peer-reviewed Conference Papers
     layout: list
     content:
       - layout: right
