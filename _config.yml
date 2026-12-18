@@ -7,7 +7,7 @@ version: 2
 
 # Personal info
 name: Jongwon Kim
-title: Postdoctoral Researcher, POSTECH
+title: "Postdoctoral Researcher in Time-Series Foundation Models at POSTECH"
 email:  jongwon.kim@lstlab.org, pioneer0517@postech.ac.kr
 # email_title: Email (Email title override)
 
@@ -45,14 +45,16 @@ additional_links:
 # google_analytics: "UA-00000000-0"
 
 # About Section
-# about_title: About Me (Use this to override about section title)
+about_title: About Me
 about_profile_image: images/jongwonkim.jpg
 about_content: | # this will include new lines to allow paragraphs
-    Hi, I'm Jongwon Kim. I received my Ph.D. in Industrial and Management Engineering from POSTECH in August 2026 and am currently a postdoctoral researcher at the Future IT Innovation Laboratory at POSTECH.
+    My research focuses on **pretraining time-series foundation models** ([DaTS-Mix](https://openreview.net/forum?id=EpNV8cjGLt), ICLR 2027) and **TSFM-based anomaly detection** ([GAPS](https://openreview.net/forum?id=ewNIO4p75i), NeurIPS 2026, and [Complexity and Statistics](https://proceedings.iclr.cc/paper_files/paper/2026/hash/d06768735ce7d11ade5baef7099b4e05-Abstract-Conference.html), ICLR 2026).
 
-    My research centers on **AI for manufacturing**. In particular, I develop methods for anomaly detection and analysis of manufacturing sensor data with **time-series foundation models**, and my most recent work focuses on building foundation models specialized for manufacturing. I am also interested in probabilistic modeling, including Gaussian processes and other Bayesian models, and its application to Bayesian optimization. Much of this work has been carried out in collaboration with Samsung Electronics, SK hynix, POSCO, and KETI, at the intersection of machine learning and Quality, Statistics, and Reliability (QSR).
+    I also develop **manufacturing-specific TSFMs** ([MTSFM](https://arxiv.org/abs/2612.21660), arXiv 2026). My applied research includes temperature monitoring for semiconductor test equipment ([IEEE Transactions on Semiconductor Manufacturing](https://doi.org/10.1109/TSM.2026.3665465), 2026). I have collaborated with Samsung Electronics, SK hynix, POSCO, and KETI.
 
-    I am currently on the job market for positions starting in September 2027. Please feel free to reach out by email (pioneer0517@postech.ac.kr).
+    I am a postdoctoral researcher at the Future IT Innovation Laboratory at POSTECH. I received my Ph.D. in Industrial and Management Engineering from POSTECH in August 2026.
+
+    I am on the job market for positions starting in **September 2027**. Please feel free to [contact me](mailto:pioneer0517@postech.ac.kr).
 #  Write an awesome description about yourself here, this supports markdown, so you can add [links](http://foobar.com) and highlight things <mark>like this</mark>.
 
 #  You can even add paragraphs by using empty lines like this and add anything else [markdown](https://www.markdownguide.org/getting-started#what-is-markdown) supports such as
@@ -62,6 +64,100 @@ about_content: | # this will include new lines to allow paragraphs
 #    - Images ![alt text](/images/landscape-trees.jpg "Trees")
 
 content:
+  - title: Conference Papers
+    layout: list
+    content:
+      - layout: right
+        border: weak
+        title: ICLR
+        sub_title: International Conference on Learning Representations
+        link: https://openreview.net/forum?id=EpNV8cjGLt
+        link_text: "OpenReview"
+        description: |
+          <div style="display:flex;align-items:baseline;gap:14px;margin-bottom:.4em;font-size:1.6rem;line-height:1.5"><span style="flex:0 0 min(160px,22%);color:#777;font-size:1.5rem;font-variant-numeric:tabular-nums;white-space:nowrap"><span class='label label-primary' style='display:inline-block;padding:.35em .7em;font-size:1.3rem;font-weight:500;letter-spacing:.02em'>2027</span></span><b><a href="https://openreview.net/forum?id=EpNV8cjGLt" target="_blank" rel="noopener noreferrer" style="color:inherit;text-underline-offset:.18em">DaTS-Mix: Selecting Pretraining Mixtures for Time-Series Foundation Models Using Domain and Temporal Statistics</a></b></div>
+          <div style="margin-left:calc(min(160px,22%) + 14px);margin-bottom:.9em;font-size:1.5rem;color:#555;line-height:1.5"><b>Kim, J.</b>, Park, J., Ha, J., Lee, J., Son, M., Song, B. and Ko, Y. M.*</div>
+      - layout: right
+        border: weak
+        title: NeurIPS
+        sub_title: Conference on Neural Information Processing Systems
+        link: https://openreview.net/forum?id=ewNIO4p75i
+        link_text: "OpenReview"
+        description: |
+          <div style="display:flex;align-items:baseline;gap:14px;margin-bottom:.4em;font-size:1.6rem;line-height:1.5"><span style="flex:0 0 min(160px,22%);color:#777;font-size:1.5rem;font-variant-numeric:tabular-nums;white-space:nowrap"><span class='label label-primary' style='display:inline-block;padding:.35em .7em;font-size:1.3rem;font-weight:500;letter-spacing:.02em'>2026</span></span><b><a href="https://openreview.net/forum?id=ewNIO4p75i" target="_blank" rel="noopener noreferrer" style="color:inherit;text-underline-offset:.18em">GAPS: Gradient-Aware Adaptation-Gap Scoring for Time-Series Anomaly Detection with Foundation Models</a></b></div>
+          <div style="margin-left:calc(min(160px,22%) + 14px);margin-bottom:.9em;font-size:1.5rem;color:#555;line-height:1.5"><b>Kim, J.</b>, Song, B. and Ko, Y. M.*</div>
+      - layout: right
+        title: ICLR
+        sub_title: International Conference on Learning Representations
+        link: https://proceedings.iclr.cc/paper_files/paper/2026/hash/d06768735ce7d11ade5baef7099b4e05-Abstract-Conference.html
+        link_text: "Proceedings"
+        description: |
+          <div style="display:flex;align-items:baseline;gap:14px;margin-bottom:.4em;font-size:1.6rem;line-height:1.5"><span style="flex:0 0 min(160px,22%);color:#777;font-size:1.5rem;font-variant-numeric:tabular-nums;white-space:nowrap"><span class='label label-primary' style='display:inline-block;padding:.35em .7em;font-size:1.3rem;font-weight:500;letter-spacing:.02em'>2026</span></span><b><a href="https://proceedings.iclr.cc/paper_files/paper/2026/file/d06768735ce7d11ade5baef7099b4e05-Paper-Conference.pdf" target="_blank" rel="noopener noreferrer" style="color:inherit;text-underline-offset:.18em">Complexity- and Statistics-Guided Anomaly Detection in Time Series Foundation Models</a></b></div>
+          <div style="margin-left:calc(min(160px,22%) + 14px);margin-bottom:.9em;font-size:1.5rem;color:#555;line-height:1.5"><b>Kim, J.</b>, Yoon, S., Ko, Y. M.*, Kim, Y., Kim, S. I. and Tae, J.</div>
+  - title: Journal Articles
+    layout: list
+    content:
+      - layout: right
+        border: weak
+        title: TMLR
+        sub_title: Transactions on Machine Learning Research
+        link: https://openreview.net/forum?id=Fm2ddpR0aw
+        link_text: "OpenReview"
+        description: |
+          <div style="display:flex;align-items:baseline;gap:14px;margin-bottom:.4em;font-size:1.6rem;line-height:1.5"><span style="flex:0 0 min(160px,22%);color:#777;font-size:1.5rem;font-variant-numeric:tabular-nums;white-space:nowrap"><span class='label label-success' style='display:inline-block;padding:.35em .7em;font-size:1.3rem;font-weight:500;letter-spacing:.02em'>2026</span></span><b><a href="https://openreview.net/forum?id=Fm2ddpR0aw" target="_blank" rel="noopener noreferrer" style="color:inherit;text-underline-offset:.18em">Patch-based Memory Gate Model in Time Series Foundation Model</a></b></div>
+          <div style="margin-left:calc(min(160px,22%) + 14px);margin-bottom:.9em;font-size:1.5rem;color:#555;line-height:1.5">Yoon, S., <b>Kim, J.</b>, Ha, J. and Ko, Y. M.*</div>
+      - layout: right
+        border: weak
+        title: IEEE Transactions on Semiconductor Manufacturing
+        link: https://doi.org/10.1109/TSM.2026.3665465
+        link_text: "DOI"
+        description: |
+          <div style="display:flex;align-items:baseline;gap:14px;margin-bottom:.4em;font-size:1.6rem;line-height:1.5"><span style="flex:0 0 min(160px,22%);color:#777;font-size:1.5rem;font-variant-numeric:tabular-nums;white-space:nowrap"><span class='label label-success' style='display:inline-block;padding:.35em .7em;font-size:1.3rem;font-weight:500;letter-spacing:.02em'>2026</span></span><b><a href="https://doi.org/10.1109/TSM.2026.3665465" target="_blank" rel="noopener noreferrer" style="color:inherit;text-underline-offset:.18em">Online Temperature Monitoring System for Semiconductor Automated Test Equipment Using Local Gaussian Process</a></b></div>
+          <div style="margin-left:calc(min(160px,22%) + 14px);margin-bottom:.9em;font-size:1.5rem;color:#555;line-height:1.5"><b>Kim, J.</b>, Baik, S. M., Yu, D., Kim, J. and Ko, Y. M.*</div>
+      - layout: right
+        border: weak
+        title: Knowledge-Based Systems
+        link: https://doi.org/10.1016/j.knosys.2024.112436
+        link_text: "DOI"
+        description: |
+          <div style="display:flex;align-items:baseline;gap:14px;margin-bottom:.4em;font-size:1.6rem;line-height:1.5"><span style="flex:0 0 min(160px,22%);color:#777;font-size:1.5rem;font-variant-numeric:tabular-nums;white-space:nowrap"><span class='label label-success' style='display:inline-block;padding:.35em .7em;font-size:1.3rem;font-weight:500;letter-spacing:.02em'>2024</span></span><b><a href="https://doi.org/10.1016/j.knosys.2024.112436" target="_blank" rel="noopener noreferrer" style="color:inherit;text-underline-offset:.18em">Constrained Density-Based Spatial Clustering of Applications with Noise (DBSCAN) Using Hyperparameter Optimization</a></b></div>
+          <div style="margin-left:calc(min(160px,22%) + 14px);margin-bottom:.9em;font-size:1.5rem;color:#555;line-height:1.5"><b>Kim, J.</b>, Lee, H. and Ko, Y. M.*</div>
+      - layout: right
+        title: KSII Transactions on Internet and Information Systems
+        link: https://doi.org/10.3837/tiis.2023.08.017
+        link_text: "DOI"
+        description: |
+          <div style="display:flex;align-items:baseline;gap:14px;margin-bottom:.4em;font-size:1.6rem;line-height:1.5"><span style="flex:0 0 min(160px,22%);color:#777;font-size:1.5rem;font-variant-numeric:tabular-nums;white-space:nowrap"><span class='label label-success' style='display:inline-block;padding:.35em .7em;font-size:1.3rem;font-weight:500;letter-spacing:.02em'>2023</span></span><b><a href="https://doi.org/10.3837/tiis.2023.08.017" target="_blank" rel="noopener noreferrer" style="color:inherit;text-underline-offset:.18em">Probabilistic Modeling of Fish Growth in Smart Aquaculture Systems</a></b></div>
+          <div style="margin-left:calc(min(160px,22%) + 14px);margin-bottom:.9em;font-size:1.5rem;color:#555;line-height:1.5"><b>Kim, J.</b>, Park, E., Cho, S., Kwon, K. and Ko, Y. M.*</div>
+  - title: Preprints
+    layout: list
+    content:
+      - layout: right
+        title: arXiv
+        link: https://arxiv.org/abs/2612.21660
+        link_text: "2612.21660"
+        description: |
+          <div style="display:flex;align-items:baseline;gap:14px;margin-bottom:.4em;font-size:1.6rem;line-height:1.5"><span style="flex:0 0 min(160px,22%);color:#777;font-size:1.5rem;font-variant-numeric:tabular-nums;white-space:nowrap"><span class='label label-default' style='display:inline-block;padding:.35em .7em;font-size:1.3rem;font-weight:500;letter-spacing:.02em'>2026</span></span><b><a href="https://arxiv.org/abs/2612.21660" target="_blank" rel="noopener noreferrer" style="color:inherit;text-underline-offset:.18em">MTSFM: A Manufacturing Time-Series Foundation Model from Heterogeneous Industrial Data</a></b></div>
+          <div style="margin-left:calc(min(160px,22%) + 14px);margin-bottom:.9em;font-size:1.5rem;color:#555;line-height:1.5"><b>Kim, J.</b><sup>†</sup>, Son, M.<sup>†</sup>, Lee, J.<sup>†</sup>, Ha, J., Park, J., Yoon, S., Song, B., Lim, C., Cho, H. and Ko, Y. M.*</div>
+          <div style="margin-left:calc(min(160px,22%) + 14px);font-size:1.3rem;color:#777">† Equal contribution</div>
+  - title: Presentations
+    layout: list
+    content:
+      - layout: right
+        border: weak
+        title: "IISE Annual Conference & Expo 2026"
+        link: https://iise.secure-platform.com/annual2026/solicitations/102014/sessiongallery/schedule/items/95107/application/16596
+        link_text: "Abstract"
+        description: |
+          <div style="display:flex;align-items:baseline;gap:14px;margin-bottom:.4em;font-size:1.6rem;line-height:1.5"><span style="flex:0 0 min(160px,22%);color:#777;font-size:1.5rem;font-variant-numeric:tabular-nums;white-space:nowrap"><span class='label label-default' style='display:inline-block;padding:.35em .7em;font-size:1.3rem;font-weight:500;letter-spacing:.02em'>2026</span></span><b><a href="https://iise.secure-platform.com/annual2026/solicitations/102014/sessiongallery/schedule/items/95107/application/16596" target="_blank" rel="noopener noreferrer" style="color:inherit;text-underline-offset:.18em">A Theoretically Guaranteed Anomaly Score for Time-Series Anomaly Detection with Foundation Models</a></b></div>
+          <div style="margin-left:calc(min(160px,22%) + 14px);margin-bottom:.9em;font-size:1.5rem;color:#555;line-height:1.5"><b>Kim, J.</b> and Ko, Y. M.*</div>
+      - layout: right
+        title: "IISE Annual Conference & Expo 2025"
+        link: https://iise.secure-platform.com/annual/solicitations/102003/sessiongallery/schedule/items/94649/application/6922
+        link_text: "Abstract"
+        description: |
+          <div style="display:flex;align-items:baseline;gap:14px;margin-bottom:.4em;font-size:1.6rem;line-height:1.5"><span style="flex:0 0 min(160px,22%);color:#777;font-size:1.5rem;font-variant-numeric:tabular-nums;white-space:nowrap"><span class='label label-default' style='display:inline-block;padding:.35em .7em;font-size:1.3rem;font-weight:500;letter-spacing:.02em'>2025</span></span><b><a href="https://iise.secure-platform.com/annual/solicitations/102003/sessiongallery/schedule/items/94649/application/6922" target="_blank" rel="noopener noreferrer" style="color:inherit;text-underline-offset:.18em">Timeseries Foundation Model for Anomaly Detection in Manufacturing Sensor Data</a></b></div>
+          <div style="margin-left:calc(min(160px,22%) + 14px);margin-bottom:.9em;font-size:1.5rem;color:#555;line-height:1.5"><b>Kim, J.</b> and Ko, Y. M.*</div>
+          <div style="margin-left:calc(min(160px,22%) + 14px);margin-top:1.2em;font-size:1.3rem;color:#888">* Corresponding author</div>
   - title: Projects
     layout: list
     content:
@@ -73,52 +169,52 @@ content:
         title: Ministry of Trade, Industry and Resources
         sub_title: Project Lead (Execution)*
         description: |
-          <div style="display:flex;align-items:baseline;gap:14px;margin-bottom:.4em;font-size:1.6rem;line-height:1.5"><span style="flex:0 0 160px;color:#777;font-size:1.5rem;font-variant-numeric:tabular-nums;white-space:nowrap">2026.07 – 2028.12</span><b>Development of Core Technologies for an AI Foundation Model for Property Prediction of Materials</b></div>
-          <div style="margin-left:174px;margin-top:.2em"><span class="label" style="display:inline-block;margin:2px 4px 0 0;padding:.35em .7em;background:#eef1f4;color:#55606b;font-weight:500;font-size:1.2rem">Property prediction</span><span class="label" style="display:inline-block;margin:2px 4px 0 0;padding:.35em .7em;background:#eef1f4;color:#55606b;font-weight:500;font-size:1.2rem">Foundation model</span></div>
+          <div style="display:flex;align-items:baseline;gap:14px;margin-bottom:.4em;font-size:1.6rem;line-height:1.5"><span style="flex:0 0 min(160px,32%);color:#777;font-size:1.5rem;font-variant-numeric:tabular-nums;white-space:normal">2026.07 – 2028.12</span><b>Development of Core Technologies for an AI Foundation Model for Property Prediction of Materials</b></div>
+          <div style="margin-left:calc(min(160px,32%) + 14px);margin-top:.2em"><span class="label" style="display:inline-block;max-width:100%;white-space:normal;line-height:1.3;margin:2px 4px 0 0;padding:.35em .7em;background:#eef1f4;color:#55606b;font-weight:500;font-size:1.2rem">Property prediction</span><span class="label" style="display:inline-block;max-width:100%;white-space:normal;line-height:1.3;margin:2px 4px 0 0;padding:.35em .7em;background:#eef1f4;color:#55606b;font-weight:500;font-size:1.2rem">Foundation model</span></div>
       - layout: right
         border: weak
         title: Ministry of Trade, Industry and Resources
         sub_title: Project Lead (Execution)*
         description: |
-          <div style="display:flex;align-items:baseline;gap:14px;margin-bottom:.4em;font-size:1.6rem;line-height:1.5"><span style="flex:0 0 160px;color:#777;font-size:1.5rem;font-variant-numeric:tabular-nums;white-space:nowrap">2025.08 – 2028.02</span><b>Development of Core Technologies for Manufacturing Foundation Models</b></div>
-          <div style="margin-left:174px;margin-top:.2em"><span class="label" style="display:inline-block;margin:2px 4px 0 0;padding:.35em .7em;background:#eef1f4;color:#55606b;font-weight:500;font-size:1.2rem">Time-series foundation model</span></div>
+          <div style="display:flex;align-items:baseline;gap:14px;margin-bottom:.4em;font-size:1.6rem;line-height:1.5"><span style="flex:0 0 min(160px,32%);color:#777;font-size:1.5rem;font-variant-numeric:tabular-nums;white-space:normal">2025.08 – 2028.02</span><b>Development of Core Technologies for Manufacturing Foundation Models</b></div>
+          <div style="margin-left:calc(min(160px,32%) + 14px);margin-top:.2em"><span class="label" style="display:inline-block;max-width:100%;white-space:normal;line-height:1.3;margin:2px 4px 0 0;padding:.35em .7em;background:#eef1f4;color:#55606b;font-weight:500;font-size:1.2rem">Time-series foundation model</span></div>
       - layout: right
         border: weak
         title: Samsung Research
         sub_title: Graduate Researcher
         description: |
-          <div style="display:flex;align-items:baseline;gap:14px;margin-bottom:.4em;font-size:1.6rem;line-height:1.5"><span style="flex:0 0 160px;color:#777;font-size:1.5rem;font-variant-numeric:tabular-nums;white-space:nowrap">2024.05 – 2025.05</span><b>Graph-Based Knowledge Augmentation and Inference for Personalization</b></div>
-          <div style="margin-left:174px;margin-top:.2em"><span class="label" style="display:inline-block;margin:2px 4px 0 0;padding:.35em .7em;background:#eef1f4;color:#55606b;font-weight:500;font-size:1.2rem">Graph modeling</span></div>
+          <div style="display:flex;align-items:baseline;gap:14px;margin-bottom:.4em;font-size:1.6rem;line-height:1.5"><span style="flex:0 0 min(160px,32%);color:#777;font-size:1.5rem;font-variant-numeric:tabular-nums;white-space:normal">2024.05 – 2025.05</span><b>Graph-Based Knowledge Augmentation and Inference for Personalization</b></div>
+          <div style="margin-left:calc(min(160px,32%) + 14px);margin-top:.2em"><span class="label" style="display:inline-block;max-width:100%;white-space:normal;line-height:1.3;margin:2px 4px 0 0;padding:.35em .7em;background:#eef1f4;color:#55606b;font-weight:500;font-size:1.2rem">Graph modeling</span></div>
       - layout: right
         border: weak
         title: SK hynix
         sub_title: Lead Graduate Researcher
         description: |
-          <div style="display:flex;align-items:baseline;gap:14px;margin-bottom:.4em;font-size:1.6rem;line-height:1.5"><span style="flex:0 0 160px;color:#777;font-size:1.5rem;font-variant-numeric:tabular-nums;white-space:nowrap">2024.03 – 2024.10</span><b>FDC Trace Abnormal Pattern Detection Algorithm</b></div>
-          <div style="display:flex;align-items:baseline;gap:14px;margin-bottom:.4em;font-size:1.6rem;line-height:1.5"><span style="flex:0 0 160px;color:#777;font-size:1.5rem;font-variant-numeric:tabular-nums;white-space:nowrap">2023.03 – 2023.10</span><b>Glitch Filtering Algorithms for Multiple Sensor Trace Data with Cost Minimization</b></div>
-          <div style="margin-left:174px;margin-top:.2em"><span class="label" style="display:inline-block;margin:2px 4px 0 0;padding:.35em .7em;background:#eef1f4;color:#55606b;font-weight:500;font-size:1.2rem">Time-series anomaly detection</span></div>
+          <div style="display:flex;align-items:baseline;gap:14px;margin-bottom:.4em;font-size:1.6rem;line-height:1.5"><span style="flex:0 0 min(160px,32%);color:#777;font-size:1.5rem;font-variant-numeric:tabular-nums;white-space:normal">2024.03 – 2024.10</span><b>FDC Trace Abnormal Pattern Detection Algorithm</b></div>
+          <div style="display:flex;align-items:baseline;gap:14px;margin-bottom:.4em;font-size:1.6rem;line-height:1.5"><span style="flex:0 0 min(160px,32%);color:#777;font-size:1.5rem;font-variant-numeric:tabular-nums;white-space:normal">2023.03 – 2023.10</span><b>Glitch Filtering Algorithms for Multiple Sensor Trace Data with Cost Minimization</b></div>
+          <div style="margin-left:calc(min(160px,32%) + 14px);margin-top:.2em"><span class="label" style="display:inline-block;max-width:100%;white-space:normal;line-height:1.3;margin:2px 4px 0 0;padding:.35em .7em;background:#eef1f4;color:#55606b;font-weight:500;font-size:1.2rem">Time-series anomaly detection</span></div>
       - layout: right
         border: weak
         title: KETI
         sub_title: Lead Graduate Researcher
         description: |
-          <div style="display:flex;align-items:baseline;gap:14px;margin-bottom:.4em;font-size:1.6rem;line-height:1.5"><span style="flex:0 0 160px;color:#777;font-size:1.5rem;font-variant-numeric:tabular-nums;white-space:nowrap">2023.09 – 2023.11</span><b>Growth Modeling of Cultured Fish Based on Feed Amount and IoT Data</b></div>
-          <div style="display:flex;align-items:baseline;gap:14px;margin-bottom:.4em;font-size:1.6rem;line-height:1.5"><span style="flex:0 0 160px;color:#777;font-size:1.5rem;font-variant-numeric:tabular-nums;white-space:nowrap">2022.07 – 2022.11</span><b>Fish Growth Prediction Model for Fish Farm Aqua Twin Systems</b></div>
-          <div style="display:flex;align-items:baseline;gap:14px;margin-bottom:.4em;font-size:1.6rem;line-height:1.5"><span style="flex:0 0 160px;color:#777;font-size:1.5rem;font-variant-numeric:tabular-nums;white-space:nowrap">2021.07 – 2021.11</span><b>Fish Growth Modeling for Fish Farm Aqua Twin Systems</b></div>
-          <div style="margin-left:174px;margin-top:.2em"><span class="label" style="display:inline-block;margin:2px 4px 0 0;padding:.35em .7em;background:#eef1f4;color:#55606b;font-weight:500;font-size:1.2rem">Forecasting model</span><span class="label" style="display:inline-block;margin:2px 4px 0 0;padding:.35em .7em;background:#eef1f4;color:#55606b;font-weight:500;font-size:1.2rem">Data association</span><span class="label" style="display:inline-block;margin:2px 4px 0 0;padding:.35em .7em;background:#eef1f4;color:#55606b;font-weight:500;font-size:1.2rem">Survival analysis</span></div>
+          <div style="display:flex;align-items:baseline;gap:14px;margin-bottom:.4em;font-size:1.6rem;line-height:1.5"><span style="flex:0 0 min(160px,32%);color:#777;font-size:1.5rem;font-variant-numeric:tabular-nums;white-space:normal">2023.09 – 2023.11</span><b>Growth Modeling of Cultured Fish Based on Feed Amount and IoT Data</b></div>
+          <div style="display:flex;align-items:baseline;gap:14px;margin-bottom:.4em;font-size:1.6rem;line-height:1.5"><span style="flex:0 0 min(160px,32%);color:#777;font-size:1.5rem;font-variant-numeric:tabular-nums;white-space:normal">2022.07 – 2022.11</span><b>Fish Growth Prediction Model for Fish Farm Aqua Twin Systems</b></div>
+          <div style="display:flex;align-items:baseline;gap:14px;margin-bottom:.4em;font-size:1.6rem;line-height:1.5"><span style="flex:0 0 min(160px,32%);color:#777;font-size:1.5rem;font-variant-numeric:tabular-nums;white-space:normal">2021.07 – 2021.11</span><b>Fish Growth Modeling for Fish Farm Aqua Twin Systems</b></div>
+          <div style="margin-left:calc(min(160px,32%) + 14px);margin-top:.2em"><span class="label" style="display:inline-block;max-width:100%;white-space:normal;line-height:1.3;margin:2px 4px 0 0;padding:.35em .7em;background:#eef1f4;color:#55606b;font-weight:500;font-size:1.2rem">Forecasting model</span><span class="label" style="display:inline-block;max-width:100%;white-space:normal;line-height:1.3;margin:2px 4px 0 0;padding:.35em .7em;background:#eef1f4;color:#55606b;font-weight:500;font-size:1.2rem">Data association</span><span class="label" style="display:inline-block;max-width:100%;white-space:normal;line-height:1.3;margin:2px 4px 0 0;padding:.35em .7em;background:#eef1f4;color:#55606b;font-weight:500;font-size:1.2rem">Survival analysis</span></div>
       - layout: right
         border: weak
         title: POSCO
         sub_title: Lead Graduate Researcher
         description: |
-          <div style="display:flex;align-items:baseline;gap:14px;margin-bottom:.4em;font-size:1.6rem;line-height:1.5"><span style="flex:0 0 160px;color:#777;font-size:1.5rem;font-variant-numeric:tabular-nums;white-space:nowrap">2023.03 – 2023.11</span><b>Regression modeling</b></div>
-          <div style="margin-left:174px;margin-top:.2em"><span class="label" style="display:inline-block;margin:2px 4px 0 0;padding:.35em .7em;background:#eef1f4;color:#55606b;font-weight:500;font-size:1.2rem">Forecasting model</span><span class="label" style="display:inline-block;margin:2px 4px 0 0;padding:.35em .7em;background:#eef1f4;color:#55606b;font-weight:500;font-size:1.2rem">Regression model</span></div>
+          <div style="display:flex;align-items:baseline;gap:14px;margin-bottom:.4em;font-size:1.6rem;line-height:1.5"><span style="flex:0 0 min(160px,32%);color:#777;font-size:1.5rem;font-variant-numeric:tabular-nums;white-space:normal">2023.03 – 2023.11</span><b>Regression modeling</b></div>
+          <div style="margin-left:calc(min(160px,32%) + 14px);margin-top:.2em"><span class="label" style="display:inline-block;max-width:100%;white-space:normal;line-height:1.3;margin:2px 4px 0 0;padding:.35em .7em;background:#eef1f4;color:#55606b;font-weight:500;font-size:1.2rem">Forecasting model</span><span class="label" style="display:inline-block;max-width:100%;white-space:normal;line-height:1.3;margin:2px 4px 0 0;padding:.35em .7em;background:#eef1f4;color:#55606b;font-weight:500;font-size:1.2rem">Regression model</span></div>
       - layout: right
         title: Samsung Electronics
         sub_title: Lead Graduate Researcher
         description: |
-          <div style="display:flex;align-items:baseline;gap:14px;margin-bottom:.4em;font-size:1.6rem;line-height:1.5"><span style="flex:0 0 160px;color:#777;font-size:1.5rem;font-variant-numeric:tabular-nums;white-space:nowrap">2021.02 – 2022.01</span><b>Semiconductor Testing Temperature Monitoring System</b></div>
-          <div style="margin-left:174px;margin-top:.2em"><span class="label" style="display:inline-block;margin:2px 4px 0 0;padding:.35em .7em;background:#eef1f4;color:#55606b;font-weight:500;font-size:1.2rem">Probabilistic model</span><span class="label" style="display:inline-block;margin:2px 4px 0 0;padding:.35em .7em;background:#eef1f4;color:#55606b;font-weight:500;font-size:1.2rem">Spatio-temporal model</span></div>
+          <div style="display:flex;align-items:baseline;gap:14px;margin-bottom:.4em;font-size:1.6rem;line-height:1.5"><span style="flex:0 0 min(160px,32%);color:#777;font-size:1.5rem;font-variant-numeric:tabular-nums;white-space:normal">2021.02 – 2022.01</span><b>Semiconductor Testing Temperature Monitoring System</b></div>
+          <div style="margin-left:calc(min(160px,32%) + 14px);margin-top:.2em"><span class="label" style="display:inline-block;max-width:100%;white-space:normal;line-height:1.3;margin:2px 4px 0 0;padding:.35em .7em;background:#eef1f4;color:#55606b;font-weight:500;font-size:1.2rem">Probabilistic model</span><span class="label" style="display:inline-block;max-width:100%;white-space:normal;line-height:1.3;margin:2px 4px 0 0;padding:.35em .7em;background:#eef1f4;color:#55606b;font-weight:500;font-size:1.2rem">Spatio-temporal model</span></div>
   - title: Education
     layout: list
     content:
@@ -127,97 +223,21 @@ content:
         title: POSTECH
         sub_title: Pohang University of Science and Technology
         description: |
-          <div style="display:flex;align-items:baseline;gap:14px;margin-bottom:.4em;font-size:1.6rem;line-height:1.5"><span style="flex:0 0 160px;color:#777;font-size:1.5rem;font-variant-numeric:tabular-nums;white-space:nowrap">2022.02 – 2026.08</span><b>Ph.D. in Industrial and Management Engineering</b></div>
-          <div style="margin-left:174px;margin-bottom:.9em;font-size:1.5rem;color:#555;line-height:1.5"><span style="color:#888">Thesis ·</span> Toward Robust Anomaly Detection with Time-Series Foundation Models: Improving Anomaly Separability through Provable Mean Separation and Variance Reduction</div>
+          <div style="display:flex;align-items:baseline;gap:14px;margin-bottom:.4em;font-size:1.6rem;line-height:1.5"><span style="flex:0 0 min(160px,32%);color:#777;font-size:1.5rem;font-variant-numeric:tabular-nums;white-space:normal">2022.02 – 2026.08</span><b>Ph.D. in Industrial and Management Engineering</b></div>
+          <div style="margin-left:calc(min(160px,32%) + 14px);margin-bottom:.9em;font-size:1.5rem;color:#555;line-height:1.5"><span style="color:#888">Thesis ·</span> Toward Robust Anomaly Detection with Time-Series Foundation Models: Improving Anomaly Separability through Provable Mean Separation and Variance Reduction</div>
       - layout: right
         border: weak
         title: POSTECH
         sub_title: Pohang University of Science and Technology
         description: |
-          <div style="display:flex;align-items:baseline;gap:14px;margin-bottom:.4em;font-size:1.6rem;line-height:1.5"><span style="flex:0 0 160px;color:#777;font-size:1.5rem;font-variant-numeric:tabular-nums;white-space:nowrap">2020.03 – 2022.02</span><b>M.S. in Industrial and Management Engineering</b></div>
-          <div style="margin-left:174px;margin-bottom:.9em;font-size:1.5rem;color:#555;line-height:1.5"><span style="color:#888">Thesis ·</span> Constrained Density-Based Spatial Clustering of Applications with Noise (DBSCAN) Using Hyperparameter Optimization</div>
+          <div style="display:flex;align-items:baseline;gap:14px;margin-bottom:.4em;font-size:1.6rem;line-height:1.5"><span style="flex:0 0 min(160px,32%);color:#777;font-size:1.5rem;font-variant-numeric:tabular-nums;white-space:normal">2020.03 – 2022.02</span><b>M.S. in Industrial and Management Engineering</b></div>
+          <div style="margin-left:calc(min(160px,32%) + 14px);margin-bottom:.9em;font-size:1.5rem;color:#555;line-height:1.5"><span style="color:#888">Thesis ·</span> Constrained Density-Based Spatial Clustering of Applications with Noise (DBSCAN) Using Hyperparameter Optimization</div>
       - layout: right
         title: POSTECH
         sub_title: Pohang University of Science and Technology
         description: |
-          <div style="display:flex;align-items:baseline;gap:14px;margin-bottom:.4em;font-size:1.6rem;line-height:1.5"><span style="flex:0 0 160px;color:#777;font-size:1.5rem;font-variant-numeric:tabular-nums;white-space:nowrap">2015.03 – 2020.02</span><b>B.S. in Industrial and Management Engineering and Mathematics</b></div>
-          <div style="margin-left:174px;margin-bottom:.9em;font-size:1.5rem;color:#555;line-height:1.5">Double major</div>
-  - title: Conference Papers
-    layout: list
-    content:
-      - layout: right
-        border: weak
-        title: ICLR 
-        sub_title: International Conference on Learning Representations 
-        description: |
-          <div style="display:flex;align-items:baseline;gap:14px;margin-bottom:.4em;font-size:1.6rem;line-height:1.5"><span style="flex:0 0 min(160px,22%);color:#777;font-size:1.5rem;font-variant-numeric:tabular-nums;white-space:nowrap"><span class='label label-primary' style='display:inline-block;padding:.35em .7em;font-size:1.3rem;font-weight:500;letter-spacing:.02em'>2027</span></span><b>DaTS-Mix: Selecting Pretraining Mixtures for Time-Series Foundation Models Using Domain and Temporal Statistics</b></div>
-          <div style="margin-left:calc(min(160px,22%) + 14px);margin-bottom:.9em;font-size:1.5rem;color:#555;line-height:1.5"><b>Kim, J.</b>, Park, J., Ha, J., Lee, J., Son, M., Song, B. and Ko, Y. M.*</div>
-      - layout: right
-        border: weak
-        title: NeurIPS
-        sub_title: Conference on Neural Information Processing Systems
-        description: |
-          <div style="display:flex;align-items:baseline;gap:14px;margin-bottom:.4em;font-size:1.6rem;line-height:1.5"><span style="flex:0 0 160px;color:#777;font-size:1.5rem;font-variant-numeric:tabular-nums;white-space:nowrap"><span class='label label-primary' style='display:inline-block;padding:.35em .7em;font-size:1.3rem;font-weight:500;letter-spacing:.02em'>2026</span></span><b>GAPS: Gradient-Aware Adaptation-Gap Scoring for Time-Series Anomaly Detection with Foundation Models</b></div>
-          <div style="margin-left:174px;margin-bottom:.9em;font-size:1.5rem;color:#555;line-height:1.5"><b>Kim, J.</b>, Song, B. and Ko, Y. M.*</div>
-      - layout: right
-        title: ICLR
-        sub_title: International Conference on Learning Representations
-        description: |
-          <div style="display:flex;align-items:baseline;gap:14px;margin-bottom:.4em;font-size:1.6rem;line-height:1.5"><span style="flex:0 0 160px;color:#777;font-size:1.5rem;font-variant-numeric:tabular-nums;white-space:nowrap"><span class='label label-primary' style='display:inline-block;padding:.35em .7em;font-size:1.3rem;font-weight:500;letter-spacing:.02em'>2026</span></span><b>Complexity- and Statistics-Guided Anomaly Detection in Time Series Foundation Models</b></div>
-          <div style="margin-left:174px;margin-bottom:.9em;font-size:1.5rem;color:#555;line-height:1.5"><b>Kim, J.</b>, Ko, Y. M.*, Yoon, S., Kim, Y., Kim, S. I. and Tae, J.</div>
-  - title: Journal Articles
-    layout: list
-    content:
-      - layout: right
-        border: weak
-        title: TMLR
-        sub_title: Transactions on Machine Learning Research
-        description: |
-          <div style="display:flex;align-items:baseline;gap:14px;margin-bottom:.4em;font-size:1.6rem;line-height:1.5"><span style="flex:0 0 160px;color:#777;font-size:1.5rem;font-variant-numeric:tabular-nums;white-space:nowrap"><span class='label label-success' style='display:inline-block;padding:.35em .7em;font-size:1.3rem;font-weight:500;letter-spacing:.02em'>2026</span></span><b>Patch-Based Memory Gate Model in Time Series Foundation Model</b></div>
-          <div style="margin-left:174px;margin-bottom:.9em;font-size:1.5rem;color:#555;line-height:1.5">Yoon, S., <b>Kim, J.</b>, Ha, J. and Ko, Y. M.*</div>
-      - layout: right
-        border: weak
-        title: IEEE Transactions on Semiconductor Manufacturing
-        description: |
-          <div style="display:flex;align-items:baseline;gap:14px;margin-bottom:.4em;font-size:1.6rem;line-height:1.5"><span style="flex:0 0 160px;color:#777;font-size:1.5rem;font-variant-numeric:tabular-nums;white-space:nowrap"><span class='label label-success' style='display:inline-block;padding:.35em .7em;font-size:1.3rem;font-weight:500;letter-spacing:.02em'>2026</span></span><b>Online Surface Temperature Monitoring System for Semiconductor Automated Test Equipment Using Local Gaussian Process</b></div>
-          <div style="margin-left:174px;margin-bottom:.9em;font-size:1.5rem;color:#555;line-height:1.5"><b>Kim, J.</b>, Baik, S. M., Yu, D., Kim, J. and Ko, Y. M.*</div>
-      - layout: right
-        border: weak
-        title: Knowledge-Based Systems
-        description: |
-          <div style="display:flex;align-items:baseline;gap:14px;margin-bottom:.4em;font-size:1.6rem;line-height:1.5"><span style="flex:0 0 160px;color:#777;font-size:1.5rem;font-variant-numeric:tabular-nums;white-space:nowrap"><span class='label label-success' style='display:inline-block;padding:.35em .7em;font-size:1.3rem;font-weight:500;letter-spacing:.02em'>2025</span></span><b>Constrained Density-Based Spatial Clustering of Applications with Noise (DBSCAN) Using Hyperparameter Optimization</b></div>
-          <div style="margin-left:174px;margin-bottom:.9em;font-size:1.5rem;color:#555;line-height:1.5"><b>Kim, J.</b>, Lee, H. Y. and Ko, Y. M.*</div>
-      - layout: right
-        title: KSII Transactions on Internet and Information Systems        
-        description: |
-          <div style="display:flex;align-items:baseline;gap:14px;margin-bottom:.4em;font-size:1.6rem;line-height:1.5"><span style="flex:0 0 160px;color:#777;font-size:1.5rem;font-variant-numeric:tabular-nums;white-space:nowrap"><span class='label label-success' style='display:inline-block;padding:.35em .7em;font-size:1.3rem;font-weight:500;letter-spacing:.02em'>2024</span></span><b>A Probabilistic Fish Growth Model for a Smart Aquaculture System</b></div>
-          <div style="margin-left:174px;margin-bottom:.9em;font-size:1.5rem;color:#555;line-height:1.5"><b>Kim, J.</b>, Park, E., Cho, S., Kwon, K. and Ko, Y. M.*</div>
-  - title: Preprints
-    layout: list
-    content:
-      - layout: right
-        title: arXiv
-        link: https://arxiv.org/abs/2612.21660
-        link_text: "2612.21660"
-        description: |
-          <div style="display:flex;align-items:baseline;gap:14px;margin-bottom:.4em;font-size:1.6rem;line-height:1.5"><span style="flex:0 0 min(160px,22%);color:#777;font-size:1.5rem;font-variant-numeric:tabular-nums;white-space:nowrap"><span class='label label-default' style='display:inline-block;padding:.35em .7em;font-size:1.3rem;font-weight:500;letter-spacing:.02em'>2026</span></span><b>MTSFM: A Manufacturing Time-Series Foundation Model from Heterogeneous Industrial Data</b></div>
-          <div style="margin-left:calc(min(160px,22%) + 14px);margin-bottom:.9em;font-size:1.5rem;color:#555;line-height:1.5"><b>Kim, J.</b><sup>†</sup>, Son, M.<sup>†</sup>, Lee, J.<sup>†</sup>, Ha, J., Park, J., Yoon, S., Song, B., Lim, C., Cho, H. and Ko, Y. M.*</div>
-          <div style="margin-left:calc(min(160px,22%) + 14px);font-size:1.3rem;color:#777">† Equal contribution</div>
-  - title: Presentations
-    layout: list
-    content:
-      - layout: right
-        border: weak
-        title: "IISE Annual Conference & Expo 2026"
-        description: |
-          <div style="display:flex;align-items:baseline;gap:14px;margin-bottom:.4em;font-size:1.6rem;line-height:1.5"><span style="flex:0 0 160px;color:#777;font-size:1.5rem;font-variant-numeric:tabular-nums;white-space:nowrap"><span class='label label-default' style='display:inline-block;padding:.35em .7em;font-size:1.3rem;font-weight:500;letter-spacing:.02em'>2026</span></span><b>A Theoretically Guaranteed Anomaly Score for Time-Series Anomaly Detection with Foundation Models</b></div>
-          <div style="margin-left:174px;margin-bottom:.9em;font-size:1.5rem;color:#555;line-height:1.5"><b>Kim, J.</b> and Ko, Y. M.*</div>
-      - layout: right
-        title: "IISE Annual Conference & Expo 2025"
-        description: |
-          <div style="display:flex;align-items:baseline;gap:14px;margin-bottom:.4em;font-size:1.6rem;line-height:1.5"><span style="flex:0 0 160px;color:#777;font-size:1.5rem;font-variant-numeric:tabular-nums;white-space:nowrap"><span class='label label-default' style='display:inline-block;padding:.35em .7em;font-size:1.3rem;font-weight:500;letter-spacing:.02em'>2025</span></span><b>Timeseries Foundation Model for Anomaly Detection in Manufacturing Sensor Data</b></div>
-          <div style="margin-left:174px;margin-bottom:.9em;font-size:1.5rem;color:#555;line-height:1.5"><b>Kim, J.</b> and Ko, Y. M.*</div>
-          <div style="margin-left:174px;margin-top:1.2em;font-size:1.3rem;color:#888">* Corresponding author</div>
+          <div style="display:flex;align-items:baseline;gap:14px;margin-bottom:.4em;font-size:1.6rem;line-height:1.5"><span style="flex:0 0 min(160px,32%);color:#777;font-size:1.5rem;font-variant-numeric:tabular-nums;white-space:normal">2015.03 – 2020.02</span><b>B.S. in Industrial and Management Engineering and Mathematics</b></div>
+          <div style="margin-left:calc(min(160px,32%) + 14px);margin-bottom:.9em;font-size:1.5rem;color:#555;line-height:1.5">Double major</div>
   - title: Experience
     layout: list
     content:
@@ -226,21 +246,21 @@ content:
         title: POSTECH
         sub_title: Future IT Innovation Laboratory
         description: |
-          <div style="display:flex;align-items:baseline;gap:14px;margin-bottom:.4em;font-size:1.6rem;line-height:1.5"><span style="flex:0 0 160px;color:#777;font-size:1.5rem;font-variant-numeric:tabular-nums;white-space:nowrap">2026.09 – Present</span><b>Postdoctoral Researcher</b></div>
-          <div style="margin-left:174px;margin-bottom:.9em;font-size:1.5rem;color:#555;line-height:1.5">Time-series foundation models for forecasting and anomaly detection, and their application to manufacturing problems.</div>
+          <div style="display:flex;align-items:baseline;gap:14px;margin-bottom:.4em;font-size:1.6rem;line-height:1.5"><span style="flex:0 0 min(160px,32%);color:#777;font-size:1.5rem;font-variant-numeric:tabular-nums;white-space:normal">2026.09 – Present</span><b>Postdoctoral Researcher</b></div>
+          <div style="margin-left:calc(min(160px,32%) + 14px);margin-bottom:.9em;font-size:1.5rem;color:#555;line-height:1.5">Time-series foundation models for forecasting and anomaly detection, and their application to manufacturing problems.</div>
       - layout: right
         border: weak
         title: SMARF
         sub_title: Smart farming startup
         description: |
-          <div style="display:flex;align-items:baseline;gap:14px;margin-bottom:.4em;font-size:1.6rem;line-height:1.5"><span style="flex:0 0 160px;color:#777;font-size:1.5rem;font-variant-numeric:tabular-nums;white-space:nowrap">2019.06 – 2019.08</span><b>Intern</b></div>
-          <div style="margin-left:174px;margin-bottom:.9em;font-size:1.5rem;color:#555;line-height:1.5">Implemented an insect classification model on a small single-board computer and collected insect data in the field.</div>
+          <div style="display:flex;align-items:baseline;gap:14px;margin-bottom:.4em;font-size:1.6rem;line-height:1.5"><span style="flex:0 0 min(160px,32%);color:#777;font-size:1.5rem;font-variant-numeric:tabular-nums;white-space:normal">2019.06 – 2019.08</span><b>Intern</b></div>
+          <div style="margin-left:calc(min(160px,32%) + 14px);margin-bottom:.9em;font-size:1.5rem;color:#555;line-height:1.5">Implemented an insect classification model on a small single-board computer and collected insect data in the field.</div>
       - layout: right
         title: NAVER
         sub_title: Korea's largest search engine and web portal
         description: |
-          <div style="display:flex;align-items:baseline;gap:14px;margin-bottom:.4em;font-size:1.6rem;line-height:1.5"><span style="flex:0 0 160px;color:#777;font-size:1.5rem;font-variant-numeric:tabular-nums;white-space:nowrap">2018.07 – 2018.08</span><b>Intern</b></div>
-          <div style="margin-left:174px;margin-bottom:.9em;font-size:1.5rem;color:#555;line-height:1.5">Analyzed user feedback data.</div>
+          <div style="display:flex;align-items:baseline;gap:14px;margin-bottom:.4em;font-size:1.6rem;line-height:1.5"><span style="flex:0 0 min(160px,32%);color:#777;font-size:1.5rem;font-variant-numeric:tabular-nums;white-space:normal">2018.07 – 2018.08</span><b>Intern</b></div>
+          <div style="margin-left:calc(min(160px,32%) + 14px);margin-bottom:.9em;font-size:1.5rem;color:#555;line-height:1.5">Analyzed user feedback data.</div>
   - title: Awards
     layout: list
     content:
