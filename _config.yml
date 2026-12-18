@@ -7,7 +7,7 @@ version: 2
 
 # Personal info
 name: Jongwon Kim
-title: "Postdoctoral Researcher, POSTECH"
+title: "Postdoctoral Researcher in Time-Series Foundation Models at POSTECH"
 email:  jongwon.kim@lstlab.org, pioneer0517@postech.ac.kr
 # email_title: Email (Email title override)
 
@@ -48,9 +48,13 @@ additional_links:
 about_title: About Me
 about_profile_image: images/jongwonkim.jpg
 about_content: | # this will include new lines to allow paragraphs
-    Hi, I am a postdoctoral researcher at the Future IT Innovation Laboratory at POSTECH. I received my Ph.D. in Industrial and Management Engineering from POSTECH in August 2026.. 
+    Hi, I am Jongwon Kim. I am a postdoctoral researcher at the Future IT Innovation Laboratory at POSTECH. I received my Ph.D. in Industrial and Management Engineering from POSTECH in August 2026.
+
+    My research on **time-series foundation models (TSFMs)** focuses on pretraining ([DaTS-Mix](https://openreview.net/forum?id=EpNV8cjGLt), ICLR 2027) and TSFM-based anomaly detection ([GAPS](https://openreview.net/forum?id=ewNIO4p75i), NeurIPS 2026, and [Complexity and Statistics](https://proceedings.iclr.cc/paper_files/paper/2026/hash/d06768735ce7d11ade5baef7099b4e05-Abstract-Conference.html), ICLR 2026).
+
+    I also develop **manufacturing-specific TSFMs** ([MTSFM](https://arxiv.org/abs/2612.21660), arXiv 2026) and apply AI to semiconductor manufacturing ([IEEE Transactions on Semiconductor Manufacturing](https://doi.org/10.1109/TSM.2026.3665465), 2026). I have collaborated with Samsung Electronics, SK hynix, POSCO, and KETI.
+
     
-    My research on **time-series foundation models (TSFMs)** focuses on pretraining ([DaTS-Mix](https://openreview.net/forum?id=EpNV8cjGLt), ICLR 2027) and TSFM-based anomaly detection ([GAPS](https://openreview.net/forum?id=ewNIO4p75i), NeurIPS 2026, and [Complexity and Statistics](https://proceedings.iclr.cc/paper_files/paper/2026/hash/d06768735ce7d11ade5baef7099b4e05-Abstract-Conference.html), ICLR 2026).  I also develop **manufacturing-specific TSFMs** ([MTSFM](https://arxiv.org/abs/2612.21660), arXiv 2026). My applied research includes semiconductor manufacturing applications ([IEEE Transactions on Semiconductor Manufacturing](https://doi.org/10.1109/TSM.2026.3665465), 2026). I have collaborated with Samsung Electronics, SK hynix, POSCO, and KETI.
 
     I am on the job market for positions starting in **September 2027**. Please feel free to [contact me](mailto:pioneer0517@postech.ac.kr).
 #  Write an awesome description about yourself here, this supports markdown, so you can add [links](http://foobar.com) and highlight things <mark>like this</mark>.
@@ -142,15 +146,13 @@ content:
         description: |
           <div style="display:flex;align-items:baseline;gap:14px;margin-bottom:.4em;font-size:1.6rem;line-height:1.5"><span style="flex:0 0 min(160px,32%);color:#777;font-size:1.5rem;font-variant-numeric:tabular-nums;white-space:normal">2015.03 – 2020.02</span><b>B.S. in Industrial and Management Engineering and Mathematics</b></div>
           <div style="margin-left:calc(min(160px,32%) + 14px);margin-bottom:.9em;font-size:1.5rem;color:#555;line-height:1.5">Double major</div>
-  - title: Peer-reviewed Conference Papers
+  - title: Conference Papers
     layout: list
     content:
       - layout: right
         border: weak
         title: ICLR
         sub_title: International Conference on Learning Representations
-        link: https://openreview.net/forum?id=EpNV8cjGLt
-        link_text: "OpenReview"
         description: |
           <div style="display:flex;align-items:baseline;gap:14px;margin-bottom:.4em;font-size:1.6rem;line-height:1.5"><span style="flex:0 0 min(160px,22%);color:#777;font-size:1.5rem;font-variant-numeric:tabular-nums;white-space:nowrap"><span class='label label-primary' style='display:inline-block;padding:.35em .7em;font-size:1.3rem;font-weight:500;letter-spacing:.02em'>2027</span></span><b><a href="https://openreview.net/forum?id=EpNV8cjGLt" target="_blank" rel="noopener noreferrer" style="color:inherit;text-underline-offset:.18em">DaTS-Mix: Selecting Pretraining Mixtures for Time-Series Foundation Models Using Domain and Temporal Statistics</a></b></div>
           <div style="margin-left:calc(min(160px,22%) + 14px);margin-bottom:.9em;font-size:1.5rem;color:#555;line-height:1.5"><b>Kim, J.</b>, Park, J., Ha, J., Lee, J., Son, M., Song, B. and Ko, Y. M.*</div>
@@ -158,16 +160,12 @@ content:
         border: weak
         title: NeurIPS
         sub_title: Conference on Neural Information Processing Systems
-        link: https://openreview.net/forum?id=ewNIO4p75i
-        link_text: "OpenReview"
         description: |
           <div style="display:flex;align-items:baseline;gap:14px;margin-bottom:.4em;font-size:1.6rem;line-height:1.5"><span style="flex:0 0 min(160px,22%);color:#777;font-size:1.5rem;font-variant-numeric:tabular-nums;white-space:nowrap"><span class='label label-primary' style='display:inline-block;padding:.35em .7em;font-size:1.3rem;font-weight:500;letter-spacing:.02em'>2026</span></span><b><a href="https://openreview.net/forum?id=ewNIO4p75i" target="_blank" rel="noopener noreferrer" style="color:inherit;text-underline-offset:.18em">GAPS: Gradient-Aware Adaptation-Gap Scoring for Time-Series Anomaly Detection with Foundation Models</a></b></div>
           <div style="margin-left:calc(min(160px,22%) + 14px);margin-bottom:.9em;font-size:1.5rem;color:#555;line-height:1.5"><b>Kim, J.</b>, Song, B. and Ko, Y. M.*</div>
       - layout: right
         title: ICLR
         sub_title: International Conference on Learning Representations
-        link: https://proceedings.iclr.cc/paper_files/paper/2026/hash/d06768735ce7d11ade5baef7099b4e05-Abstract-Conference.html
-        link_text: "Proceedings"
         description: |
           <div style="display:flex;align-items:baseline;gap:14px;margin-bottom:.4em;font-size:1.6rem;line-height:1.5"><span style="flex:0 0 min(160px,22%);color:#777;font-size:1.5rem;font-variant-numeric:tabular-nums;white-space:nowrap"><span class='label label-primary' style='display:inline-block;padding:.35em .7em;font-size:1.3rem;font-weight:500;letter-spacing:.02em'>2026</span></span><b><a href="https://proceedings.iclr.cc/paper_files/paper/2026/file/d06768735ce7d11ade5baef7099b4e05-Paper-Conference.pdf" target="_blank" rel="noopener noreferrer" style="color:inherit;text-underline-offset:.18em">Complexity- and Statistics-Guided Anomaly Detection in Time Series Foundation Models</a></b></div>
           <div style="margin-left:calc(min(160px,22%) + 14px);margin-bottom:.9em;font-size:1.5rem;color:#555;line-height:1.5"><b>Kim, J.</b>, Yoon, S., Ko, Y. M.*, Kim, Y., Kim, S. I. and Tae, J.</div>
@@ -178,31 +176,23 @@ content:
         border: weak
         title: TMLR
         sub_title: Transactions on Machine Learning Research
-        link: https://openreview.net/forum?id=Fm2ddpR0aw
-        link_text: "OpenReview"
         description: |
           <div style="display:flex;align-items:baseline;gap:14px;margin-bottom:.4em;font-size:1.6rem;line-height:1.5"><span style="flex:0 0 min(160px,22%);color:#777;font-size:1.5rem;font-variant-numeric:tabular-nums;white-space:nowrap"><span class='label label-success' style='display:inline-block;padding:.35em .7em;font-size:1.3rem;font-weight:500;letter-spacing:.02em'>2026</span></span><b><a href="https://openreview.net/forum?id=Fm2ddpR0aw" target="_blank" rel="noopener noreferrer" style="color:inherit;text-underline-offset:.18em">Patch-based Memory Gate Model in Time Series Foundation Model</a></b></div>
           <div style="margin-left:calc(min(160px,22%) + 14px);margin-bottom:.9em;font-size:1.5rem;color:#555;line-height:1.5">Yoon, S., <b>Kim, J.</b>, Ha, J. and Ko, Y. M.*</div>
       - layout: right
         border: weak
         title: IEEE Transactions on Semiconductor Manufacturing
-        link: https://doi.org/10.1109/TSM.2026.3665465
-        link_text: "DOI"
         description: |
           <div style="display:flex;align-items:baseline;gap:14px;margin-bottom:.4em;font-size:1.6rem;line-height:1.5"><span style="flex:0 0 min(160px,22%);color:#777;font-size:1.5rem;font-variant-numeric:tabular-nums;white-space:nowrap"><span class='label label-success' style='display:inline-block;padding:.35em .7em;font-size:1.3rem;font-weight:500;letter-spacing:.02em'>2026</span></span><b><a href="https://doi.org/10.1109/TSM.2026.3665465" target="_blank" rel="noopener noreferrer" style="color:inherit;text-underline-offset:.18em">Online Temperature Monitoring System for Semiconductor Automated Test Equipment Using Local Gaussian Process</a></b></div>
           <div style="margin-left:calc(min(160px,22%) + 14px);margin-bottom:.9em;font-size:1.5rem;color:#555;line-height:1.5"><b>Kim, J.</b>, Baik, S. M., Yu, D., Kim, J. and Ko, Y. M.*</div>
       - layout: right
         border: weak
         title: Knowledge-Based Systems
-        link: https://doi.org/10.1016/j.knosys.2024.112436
-        link_text: "DOI"
         description: |
           <div style="display:flex;align-items:baseline;gap:14px;margin-bottom:.4em;font-size:1.6rem;line-height:1.5"><span style="flex:0 0 min(160px,22%);color:#777;font-size:1.5rem;font-variant-numeric:tabular-nums;white-space:nowrap"><span class='label label-success' style='display:inline-block;padding:.35em .7em;font-size:1.3rem;font-weight:500;letter-spacing:.02em'>2024</span></span><b><a href="https://doi.org/10.1016/j.knosys.2024.112436" target="_blank" rel="noopener noreferrer" style="color:inherit;text-underline-offset:.18em">Constrained Density-Based Spatial Clustering of Applications with Noise (DBSCAN) Using Hyperparameter Optimization</a></b></div>
           <div style="margin-left:calc(min(160px,22%) + 14px);margin-bottom:.9em;font-size:1.5rem;color:#555;line-height:1.5"><b>Kim, J.</b>, Lee, H. and Ko, Y. M.*</div>
       - layout: right
         title: KSII Transactions on Internet and Information Systems
-        link: https://doi.org/10.3837/tiis.2023.08.017
-        link_text: "DOI"
         description: |
           <div style="display:flex;align-items:baseline;gap:14px;margin-bottom:.4em;font-size:1.6rem;line-height:1.5"><span style="flex:0 0 min(160px,22%);color:#777;font-size:1.5rem;font-variant-numeric:tabular-nums;white-space:nowrap"><span class='label label-success' style='display:inline-block;padding:.35em .7em;font-size:1.3rem;font-weight:500;letter-spacing:.02em'>2023</span></span><b><a href="https://doi.org/10.3837/tiis.2023.08.017" target="_blank" rel="noopener noreferrer" style="color:inherit;text-underline-offset:.18em">Probabilistic Modeling of Fish Growth in Smart Aquaculture Systems</a></b></div>
           <div style="margin-left:calc(min(160px,22%) + 14px);margin-bottom:.9em;font-size:1.5rem;color:#555;line-height:1.5"><b>Kim, J.</b>, Park, E., Cho, S., Kwon, K. and Ko, Y. M.*</div>
@@ -211,8 +201,6 @@ content:
     content:
       - layout: right
         title: arXiv
-        link: https://arxiv.org/abs/2612.21660
-        link_text: "2612.21660"
         description: |
           <div style="display:flex;align-items:baseline;gap:14px;margin-bottom:.4em;font-size:1.6rem;line-height:1.5"><span style="flex:0 0 min(160px,22%);color:#777;font-size:1.5rem;font-variant-numeric:tabular-nums;white-space:nowrap"><span class='label label-default' style='display:inline-block;padding:.35em .7em;font-size:1.3rem;font-weight:500;letter-spacing:.02em'>2026</span></span><b><a href="https://arxiv.org/abs/2612.21660" target="_blank" rel="noopener noreferrer" style="color:inherit;text-underline-offset:.18em">MTSFM: A Manufacturing Time-Series Foundation Model from Heterogeneous Industrial Data</a></b></div>
           <div style="margin-left:calc(min(160px,22%) + 14px);margin-bottom:.9em;font-size:1.5rem;color:#555;line-height:1.5"><b>Kim, J.</b><sup>†</sup>, Son, M.<sup>†</sup>, Lee, J.<sup>†</sup>, Ha, J., Park, J., Yoon, S., Song, B., Lim, C., Cho, H. and Ko, Y. M.*</div>
@@ -223,15 +211,11 @@ content:
       - layout: right
         border: weak
         title: "IISE Annual Conference & Expo 2026"
-        link: https://iise.secure-platform.com/annual2026/solicitations/102014/sessiongallery/schedule/items/95107/application/16596
-        link_text: "Abstract"
         description: |
           <div style="display:flex;align-items:baseline;gap:14px;margin-bottom:.4em;font-size:1.6rem;line-height:1.5"><span style="flex:0 0 min(160px,22%);color:#777;font-size:1.5rem;font-variant-numeric:tabular-nums;white-space:nowrap"><span class='label label-default' style='display:inline-block;padding:.35em .7em;font-size:1.3rem;font-weight:500;letter-spacing:.02em'>2026</span></span><b><a href="https://iise.secure-platform.com/annual2026/solicitations/102014/sessiongallery/schedule/items/95107/application/16596" target="_blank" rel="noopener noreferrer" style="color:inherit;text-underline-offset:.18em">A Theoretically Guaranteed Anomaly Score for Time-Series Anomaly Detection with Foundation Models</a></b></div>
           <div style="margin-left:calc(min(160px,22%) + 14px);margin-bottom:.9em;font-size:1.5rem;color:#555;line-height:1.5"><b>Kim, J.</b> and Ko, Y. M.*</div>
       - layout: right
         title: "IISE Annual Conference & Expo 2025"
-        link: https://iise.secure-platform.com/annual/solicitations/102003/sessiongallery/schedule/items/94649/application/6922
-        link_text: "Abstract"
         description: |
           <div style="display:flex;align-items:baseline;gap:14px;margin-bottom:.4em;font-size:1.6rem;line-height:1.5"><span style="flex:0 0 min(160px,22%);color:#777;font-size:1.5rem;font-variant-numeric:tabular-nums;white-space:nowrap"><span class='label label-default' style='display:inline-block;padding:.35em .7em;font-size:1.3rem;font-weight:500;letter-spacing:.02em'>2025</span></span><b><a href="https://iise.secure-platform.com/annual/solicitations/102003/sessiongallery/schedule/items/94649/application/6922" target="_blank" rel="noopener noreferrer" style="color:inherit;text-underline-offset:.18em">Timeseries Foundation Model for Anomaly Detection in Manufacturing Sensor Data</a></b></div>
           <div style="margin-left:calc(min(160px,22%) + 14px);margin-bottom:.9em;font-size:1.5rem;color:#555;line-height:1.5"><b>Kim, J.</b> and Ko, Y. M.*</div>
