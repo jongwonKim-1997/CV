@@ -51,7 +51,7 @@ additional_links:
 about_title: About Me
 about_profile_image: images/jongwonkim.jpg
 about_content: | # this will include new lines to allow paragraphs
-Hi, I am Jongwon Kim. I am a postdoctoral researcher at the Future IT Innovation Laboratory at POSTECH. I received my Ph.D. in Industrial and Management Engineering from POSTECH in August 2026. (supervised by <a href="https://www.ymko.net/" style="color:#315A80;color-scheme:light dark;color:light-dark(#315A80,#A5C5E5);text-underline-offset:.18em;white-space:nowrap">Young Myoung Ko</a>)
+    Hi, I am Jongwon Kim. I am a postdoctoral researcher at the Future IT Innovation Laboratory at POSTECH. I received my Ph.D. in Industrial and Management Engineering from POSTECH in August 2026. (supervised by <a href="https://www.ymko.net/" style="color:#315A80;color-scheme:light dark;color:light-dark(#315A80,#A5C5E5);text-underline-offset:.18em;white-space:nowrap">Young Myoung Ko</a>)
 
     My research on **time-series foundation models (TSFMs)** focuses on pretraining (<a href="https://openreview.net/forum?id=EpNV8cjGLt" style="color:#315A80;color-scheme:light dark;color:light-dark(#315A80,#A5C5E5);text-underline-offset:.18em">DaTS-Mix</a>, ICLR 2027) and TSFM-based anomaly detection (<a href="https://openreview.net/forum?id=ewNIO4p75i" style="color:#315A80;color-scheme:light dark;color:light-dark(#315A80,#A5C5E5);text-underline-offset:.18em">GAPS</a>, NeurIPS 2026, and <a href="https://proceedings.iclr.cc/paper_files/paper/2026/hash/d06768735ce7d11ade5baef7099b4e05-Abstract-Conference.html" style="color:#315A80;color-scheme:light dark;color:light-dark(#315A80,#A5C5E5);text-underline-offset:.18em">Complexity and Statistics</a>, ICLR 2026).
 
