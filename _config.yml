@@ -223,7 +223,7 @@ content:
           <div style="display:flex;align-items:baseline;gap:14px;margin-bottom:.4em;font-size:1.6rem;line-height:1.5"><span style="flex:0 0 min(160px,22%);color:#777;font-size:1.5rem;font-variant-numeric:tabular-nums;white-space:nowrap"><span class='label label-default' style='display:inline-block;padding:.35em .7em;font-size:1.3rem;font-weight:500;letter-spacing:.02em'>2025</span></span><b><a href="https://iise.secure-platform.com/annual/solicitations/102003/sessiongallery/schedule/items/94649/application/6922" target="_blank" rel="noopener noreferrer" style="color:inherit;text-underline-offset:.18em">Timeseries Foundation Model for Anomaly Detection in Manufacturing Sensor Data</a></b></div>
           <div style="margin-left:calc(min(160px,22%) + 14px);margin-bottom:.9em;font-size:1.5rem;color:#555;line-height:1.5"><b>Kim, J.</b> and Ko, Y. M.*</div>
           <div style="margin-left:calc(min(160px,22%) + 14px);margin-top:1.2em;font-size:1.3rem;color:#888">* Corresponding author</div>
-    - title: Experience
+  - title: Experience
     layout: list
     content:
       - layout: right
